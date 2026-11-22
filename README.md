@@ -17,7 +17,8 @@ always measured and tested.*
 - **2º lugar mundial** na BRICS Hi-Tech Future Skills Competition 2026, em IA industrial (Ecaterimburgo, Rússia).
 - **2º lugar na Grand Final do HACKaSTONE 2026** (Amsterdã) com o EduBot.
 - **Autor principal** de artigo apresentado na Conference AI for Education The Netherlands 2026.
-- 6º lugar na Final Nacional do AWS DeepRacer e programação competitiva em C++ (Maratona SBC/ICPC).
+- **2º lugar em Salvador e na Bahia** na Maratona de Programação SBC/ICPC 2026.
+- 6º lugar na Final Nacional do AWS DeepRacer (aprendizado por reforço).
 
 ## Projeto principal: [EduBot](https://github.com/VictorBarretoAndrade/EduBot)
 
