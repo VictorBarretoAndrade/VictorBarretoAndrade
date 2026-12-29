@@ -30,6 +30,7 @@ importantes do agente. Liderei a equipe de 8 pessoas como líder técnico.
 
 - [**CobotSort AI**](https://github.com/VictorBarretoAndrade/BRICS_CobotSort): braço robótico simulado que separa peças por cor com um detector treinado só com imagens sintéticas.
 - [**PedidoJSON PT-BR**](https://github.com/VictorBarretoAndrade/PedidoJSON-PTBR): modelo de linguagem pequeno ajustado para transformar pedidos de delivery em dados estruturados.
+- [**Balloon Tracking**](https://github.com/VictorBarretoAndrade/Balloon_tracking): câmera pan-tilt simulada que prevê o movimento de um balão e o mantém na mira, com cinco controladores comparados.
 - [**FalteiSenai**](https://github.com/VictorBarretoAndrade/FalteiSenai): consulta de faltas para estudantes, top 3 no Google.
 - [**CatchNet**](https://github.com/VictorBarretoAndrade/CatchNet): apoio à decisão contra furto de energia, pôster no SIINTEC 2026.
 
